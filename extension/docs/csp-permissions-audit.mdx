@@ -1,0 +1,23 @@
+**CSP & Permissions Audit**
+
+- App: `vimeo-downloader`
+- Manifest: MV3
+
+**Current Permissions**
+- `downloads`, `storage`, `tabs`, `scripting`, `webNavigation`, `offscreen`, `cookies`, `declarativeNetRequest`
+- Host permissions: Vimeo domains, CDNs, Gumroad, `<all_urls>`
+- CSP: extension pages `script-src 'self' 'wasm-unsafe-eval'`; sandbox includes `'unsafe-inline'`
+
+**Observed Usage (evidence)**
+- `cookies`: background uses `chrome.cookies.get/getAll` for Vimeo.
+- `offscreen`: FastStream offscreen doc used (not wasm).
+- `webNavigation`: used to enumerate frames and message them.
+- `declarativeNetRequest`: dynamic rule updates present.
+- `tabs`, `scripting`, `downloads`, `storage`: widely used.
+- No WebAssembly usage in extension pages.
+
+**Recommendations**
+- Host permissions: remove `<all_urls>`; scope to Vimeo and related CDNs/APIs actually used.
+- CSP: drop `'wasm-unsafe-eval'` from `extension_pages`; remove `sandbox` CSP or at least `'unsafe-inline'` (no sandboxed pages).
+- Keep: `cookies`, `offscreen`, `webNavigation`, `declarativeNetRequest`, `tabs`, `scripting`, `downloads`, `storage`.
+

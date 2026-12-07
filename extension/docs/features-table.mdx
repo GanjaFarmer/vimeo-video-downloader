@@ -1,0 +1,52 @@
+# Vimeo Video Downloader - Supported Video Types
+
+| Video Type             | Platform                | Download Method        | Status     | Notes                              |
+| ---------------------- | ----------------------- | ---------------------- | ---------- | ---------------------------------- |
+| **Standard Videos**    | Vimeo video pages       | Player config extract  | ✅ Works   | Individual video downloads         |
+| **Embedded Videos**    | Third-party sites       | Iframe detection       | ✅ Works   | Vimeo embeds on external websites  |
+| **Password Videos**    | Protected Vimeo content | Password prompt        | ✅ Works   | Requires password input            |
+| **Private Videos**     | Private Vimeo content   | Cookie authentication  | ✅ Works   | Requires Vimeo login               |
+| **Multiple Qualities** | All Vimeo videos        | Quality selection      | ✅ Works   | Multiple resolution options        |
+| **HLS Streams**        | Vimeo adaptive content  | FastStream processing  | ✅ Works   | Segment download and merge         |
+| **Progress Tracking**  | All downloads           | Real-time monitoring   | ✅ Works   | Visual progress with cancellation  |
+
+## Supported Formats
+
+- **Progressive MP4** (Direct download files in various qualities)
+- **HLS Streams** (Adaptive streaming with FastStream processing)
+- **Multiple resolutions** (Quality options based on available files)
+- **Thumbnail extraction** (Video preview images)
+
+## Requirements
+
+- Chrome/Chromium browser only (Manifest V3)
+- Valid license key required (Gumroad purchase)
+- Internet connection for API calls
+- FastStream for HLS stream processing
+
+## Supported Vimeo URLs
+
+- Standard videos: `https://vimeo.com/*`
+- Subdomains: `https://*.vimeo.com/*`
+- Player embeds: `https://player.vimeo.com/*`
+- Third-party embeds: `Vimeo iframes on external websites`
+- CDN access: `https://*.vimeocdn.com/*`
+
+## User Interface
+
+- **License activation** - Email and license key validation system
+- **Embed detection** - Automatic detection of Vimeo embeds on external sites
+- **Password support** - Input field for password-protected videos
+- **Video metadata display** - Thumbnail, title, owner, quality, description
+- **Quality selection** - Dropdown with available resolution options
+- **Download progress** - Real-time progress bar with speed and cancellation
+- **Help system** - Built-in usage instructions
+- **One-click downloads** - Download button appears automatically on Vimeo videos
+- **Download overlay buttons** - Direct download buttons overlay on each video player for instant access
+- **Smart popup detection** - Automatically detects Vimeo videos on any page you visit
+- **User-friendly popup** - Clean, intuitive interface for browsing and downloading videos
+- **Download manager** - Manage multiple concurrent downloads (up to 3 simultaneous)
+- **Cancel anytime** - Stop downloads in progress without losing progress
+- **Video thumbnails** - Preview images before downloading
+- **Download quality indicator** - See available resolution options before downloading
+- **Automatic format selection** - Intelligently chooses best format based on video type

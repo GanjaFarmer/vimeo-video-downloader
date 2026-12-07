@@ -1,0 +1,46 @@
+# Vimeo Downloader Testing Plan
+
+Here is a list of test cases to verify the functionality of the Vimeo Downloader extension.
+
+## Standard Videos
+
+- [x] **Standard Video:** [https://vimeo.com/1119607860](https://vimeo.com/1119607860)
+- [x] **Player Embed:** [https://player.vimeo.com/video/54469442](https://player.vimeo.com/video/54469442)
+- [x] **Channel Video:** [http://vimeo.com/channels/keypeele/75629013](http://vimeo.com/channels/keypeele/75629013)
+- [x] **Video with Subtitles:** [http://vimeo.com/76979871](http://vimeo.com/76979871)
+
+## Special Cases
+
+- [x] **Password Protected Video:** [http://vimeo.com/68375962](http://vimeo.com/68375962) (Password: `youtube-dl`)
+- [x] **Unlisted Hash Video:** [https://vimeo.com/160743502/abd0e13fb4](https://vimeo.com/160743502/abd0e13fb4)
+- [x] **On Demand Trailer:** [https://vimeo.com/ondemand/thetalent](https://vimeo.com/ondemand/thetalent) (not working)
+- [x] **Review Page:** [https://vimeo.com/user170863801/review/996447483/a316d6ed8d](https://vimeo.com/user170863801/review/996447483/a316d6ed8d)
+
+## Live Events
+
+- [x] **Was Live Event:** [https://vimeo.com/event/4745644](https://vimeo.com/event/4745644)
+- [x] **Live Stream:** [https://vimeo.com/event/4768062](https://vimeo.com/event/4768062)
+
+# Third Party Video Embeds (other peoples websites)
+
+- [x] **Publicly Available** [https://digital.uoregon.edu/drupal/videos/vimeo](https://digital.uoregon.edu/drupal/videos/vimeo)
+- [ ] **Private Available** [https://app.gtowizard.com/coaching?video_id=2f6e266f-90fe-422f-83dc-2147ff5a6d4e](https://app.gtowizard.com/coaching?video_id=2f6e266f-90fe-422f-83dc-2147ff5a6d4e)
+
+huge one: https://vimeo.com/519981982?turnstile=0.9JvlLXKtLQXga2os928Msyd9J0rAdaJ0sdn-JD1VNt9CeENQ3SBwk_QuPdmM8Tl5IyH84uTqJnDREhR8QJgr6PH4Usrod1i2SiN9z5VkA5t0OhUFO6k4WaLA_cBo3Zzf69NeSup1-XjdlDjWl6wLNu1gDIsNpUtLO-SjpXxAIRsAFy2UWOaGV7DzT_TQEFqv8Nc5926PkwlNvDrzefawK1EqNtXmo-WfOdrNsSv4Ocbuh_se_uzH4A8W5PmBRl614ZHEuHAMHeNF4RcF_jt6bGfuoVPDN0YxNeLGsH3jd2MaEc0o19e0WI__l6SwPLYdoZT4YlK2vGVPtrRDCSZzpEfJhqfDT0E3nPnvGY-l6CPklfzk11dvv2AP077HR1fuYmSgeapO2iovm2LDEVu93z2XHVvyka0IPklwLEhyu6f6vBXSSTSdLSWjrHA7Dj8_q_9M76bEz4l1ULoyhjb2Jw8Z-l-1AyCIaLe2RsOi6qlmmVeaJDxdMpzBEH6TtUgvMv7NmUJUwocS0inm03arhhpNIcY5NQRkGoewEVUscuYyp1nCLdktcNrtpv7fb665M9fNNW6JhgGSmL2GyrUtZ4l8qK6TS6O1yo-9bd4nlnUSayqn4aUw5OTP7yZhAOsm82ihWSOLcVaVm4z6nhfaWIoZfD7Ipr10pA1Z4IJrd9fOY4bTWWdhgE3VDi6JIX-_75qFU7gdE2h0vzt4BJDmdltsVoSkoKUpd_hCR5r9bEysj04G1qOJALSdSz9B5gP7Q0HBi-_JZBlsKg7xbyMFKfhD6WO0YwfrJmPWPJQ7xwOXobTNz3G6HzlnmTZ7Q3Lbc4ytTSC9NKBlGlZNzIPXU2eoKcDkl1Lo9mfn5r2NgpL0w0c2tWzoKBVb2u8MIhKd_nEFMPbWkMn9C_3DYVmu1fPDG83Tq2Mkg6hy4_by2ip7VEAD6OJE-xncj6Cs0y8m.JmtFq7t2AoNWGJizWdJ2kA.23f012acd7542bb551ceb611353acc8a3d92b529454f4b36c7cfc65cd40d6f87
+
+Multiple Embeds on Page:
+
+https://shiatsuapos.com/55-convegno-nazionale-apos  Password: CNVG_55_APOS2025!
+
+
+Weird unlisted hash edge case
+
+https://vimeo.com/1118190054/173a644b6d
+
+vimeo share URL 
+
+https://vimeo.com/1100807276?ts=0&share=copy
+
+pw: 0QK£(0N5#z3
+
+we need large video for medibunny paths to test array buffer allocation failures

@@ -1,0 +1,31 @@
+SERP Apps Source-Available Distribution License
+
+Copyright (c) 2024-2026 SERP Apps. All rights reserved.
+
+This repository publishes the browser extension source code for transparency,
+security review, and personal local installation.
+
+1. Permitted Use
+   You may inspect the source code in this repository and load the extension
+   unpacked in a Chromium-based browser for personal, non-commercial use.
+
+2. Restrictions
+   Except where expressly required by an applicable third-party license listed
+   below, you may not redistribute, republish, sell, sublicense, or publish
+   modified versions of the SERP proprietary files to any browser extension
+   store or third-party distribution channel without written permission.
+
+3. Third-Party Components
+   Bundled third-party libraries remain subject to their own licenses. In
+   particular, Mediabunny (extension/modules/serp-stream-engine/mediabunny.min.mjs
+   and extension/modules/mediabunny/) is licensed under the Mozilla Public
+   License 2.0 (MPL-2.0). Full attribution and checksum details are included in:
+   - extension/modules/serp-stream-engine/THIRD_PARTY_NOTICES.txt
+   - extension/modules/serp-stream-engine/mediabunny.LICENSE.txt
+
+4. Warranty Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+Licensing & support inquiries: help@serp.co
